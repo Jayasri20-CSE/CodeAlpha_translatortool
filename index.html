@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language Translator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Language Translator</h1>
+      <p class="subtitle">Translate words and sentences </p>
+    </header>
+
+    <main class="translator-card">
+      <div class="lang-controls">
+        <select id="source-lang">
+          <option value="autodetect" selected>Detect Language</option>
+          <option value="en">English</option>
+          <option value="es">Spanish (Español)</option>
+          <option value="fr">French (Français)</option>
+          <option value="de">German (Deutsch)</option>
+          <option value="it">Italian (Italiano)</option>
+          <option value="pt">Portuguese (Português)</option>
+          <option value="ru">Russian (Русский)</option>
+          <option value="zh">Chinese (中文)</option>
+          <option value="ja">Japanese (日本語)</option>
+          <option value="ar">Arabic (العربية)</option>
+          <option value="hi">Hindi (हिन्दी)</option>
+        </select>
+
+        <button id="swap-langs" title="Swap Languages" class="icon-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 7h16M16 3l4 4-4 4M20 17H4M8 13L4 17l4 4" />
+          </svg>
+        </button>
+
+        <select id="target-lang">
+          <option value="es" selected>Spanish (Español)</option>
+          <option value="en">English</option>
+          <option value="fr">French (Français)</option>
+          <option value="de">German (Deutsch)</option>
+          <option value="it">Italian (Italiano)</option>
+          <option value="pt">Portuguese (Português)</option>
+          <option value="ru">Russian (Русский)</option>
+          <option value="zh">Chinese (中文)</option>
+          <option value="ja">Japanese (日本語)</option>
+          <option value="ar">Arabic (العربية)</option>
+          <option value="hi">Hindi (हिन्दी)</option>
+        </select>
+      </div>
+
+      <div class="text-boxes">
+        <div class="box-container">
+          <textarea id="input-text" placeholder="Type or paste your text here..." maxlength="1000"></textarea>
+          <div class="box-footer">
+            <span id="char-count">0 / 1000</span>
+            <button id="clear-btn" class="text-btn" title="Clear text">Clear</button>
+          </div>
+        </div>
+
+        <div class="box-container output-container">
+          <textarea id="output-text" placeholder="Translation will appear here..." readonly></textarea>
+          <div class="box-footer">
+            <div class="left-actions">
+              <button id="copy-btn" class="icon-btn" title="Copy to clipboard">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+              <button id="tts-btn" class="icon-btn" title="Listen to translation">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+              </button>
+            </div>
+            <span id="copy-status">Copied!</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button id="translate-btn">Translate</button>
+      </div>
+    </main>
+    <footer>
+      <p>Language Translator Project</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
