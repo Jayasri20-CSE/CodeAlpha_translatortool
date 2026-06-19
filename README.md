@@ -13,3 +13,4 @@ This is a simple webpage to translate text from one language to another.
 Just double-click on `index.html` to open it in Chrome, Edge, Firefox, or any other web browser. 
 Type your text, pick the languages, and click the "Translate" button.
 # CodeAlpha_languagetranslator
+# CodeAlpha_translatortool
