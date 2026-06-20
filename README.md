@@ -1,16 +1,28 @@
-# Simple Translator Project
+]# CodeAlpha Translator Tool
 
-This is a simple webpage to translate text from one language to another.
+A simple web application that translates text between multiple languages quickly and efficiently.
 
 ## Features
-- Translates between 10+ languages using the free Google Translate API.
-- Can auto-detect the input language.
-- Has a swap button to switch languages and texts.
-- Copy button to copy the translation easily.
-- Speak button to hear the translation read aloud.
+- Supports translation between 10+ languages
+- Automatic language detection
+- Swap source and target languages
+- Copy translated text with one click
+- Text-to-speech functionality
+- Clean and responsive interface
 
-## How to use
-Just double-click on `index.html` to open it in Chrome, Edge, Firefox, or any other web browser. 
-Type your text, pick the languages, and click the "Translate" button.
-# CodeAlpha_languagetranslator
-# CodeAlpha_translatortool
+## How to Use
+Open `index.html` in any modern web browser.
+
+1. Enter the text to translate.
+2. Select the source and target languages.
+3. Click the **Translate** button.
+4. Use the **Copy** or **Speak** buttons as needed.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Google Translate API
+
+## Project
+Developed as part of the CodeAlpha Internship Program.
